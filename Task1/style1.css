@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    margin: 50px;
+    border: 2px solid ;
+    border-radius: 10px;
+    width: 150px;
+    height: auto;
+    text-align: center;
+    padding: 10px;
+    line-height: 30px;
+    display: inline-block;
+}
+.main{
+    border: 2px solid;
+    display: flex;
+    margin: 20px;
+    border-radius: 10px;
+    
+}
+button{
+    background-color: lightskyblue;
+    border-radius: 5px;
+}

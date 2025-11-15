@@ -1,0 +1,46 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+h1{
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    color: white;
+    background-color:grey;
+ 
+}
+.form{
+    width: 300px;
+    box-shadow: 10px 10px 10px black;
+}
+.nav{
+    padding: 20px;
+    background-color: skyblue;
+    text-align: center;
+   
+}
+a{
+    padding: 10px;
+    
+    color:black;
+    font-weight: bold;
+    
+}
+.nav a:hover{
+    background-color: lightblue;
+    border-radius: 15px;
+}
+.box{
+    border: 2px solid blue;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    text-align: center;
+    margin: 50px;
+}
+.box:hover{
+    background-color: red;
+    text-transform: ;
+}
